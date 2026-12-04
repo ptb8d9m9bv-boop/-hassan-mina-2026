@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c1f2d" />
+  <title>دعوة زفاف حسن ومينا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --gold:#d9b36c; --navy:#102737; --cream:#f7f1e5; --dark:#071722; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; color:var(--cream); font-family:'Tajawal',sans-serif; background:
+      radial-gradient(circle at 50% 18%,rgba(217,179,108,.16),transparent 24%),
+      linear-gradient(145deg,#071722,#102737 55%,#071722); }
+    body::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.08;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d9b36c'%3E%3Cpath d='M40 7l8 25 25 8-25 8-8 25-8-25-25-8 25-8z'/%3E%3C/g%3E%3C/svg%3E"); }
+    .page { min-height:100vh; display:grid; place-items:center; padding:28px 14px; }
+    .card { width:min(680px,100%); position:relative; overflow:hidden; text-align:center; border:1px solid rgba(217,179,108,.72);
+      border-radius:22px; padding:26px 18px 22px; background:linear-gradient(145deg,rgba(16,39,55,.96),rgba(7,23,34,.98));
+      box-shadow:0 24px 70px rgba(0,0,0,.42), inset 0 0 55px rgba(217,179,108,.05); }
+    .card::before,.card::after { content:""; position:absolute; width:170px; height:170px; border:1px solid rgba(217,179,108,.38); transform:rotate(45deg); }
+    .card::before { right:-115px; top:-115px; } .card::after { left:-115px; bottom:-115px; }
+    .ornament { color:var(--gold); font-size:23px; letter-spacing:10px; margin-bottom:8px; }
+    .bismillah { color:var(--gold); font-family:'Amiri',serif; font-size:20px; margin:8px 0 18px; }
+    .host { line-height:1.9; font-size:17px; margin:0; }
+    .names { margin:19px 0 15px; font-family:'Amiri',serif; }
+    .names .groom,.names .bride { display:inline-block; font-size:48px; line-height:1.2; color:#fff; }
+    .amp { color:var(--gold); font-size:34px; margin:0 10px; }
+    .invitation { color:#ddd6c8; font-size:16px; margin:10px 0 18px; }
+    .info { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; max-width:540px; margin:auto; }
+    .box { min-height:104px; display:flex; flex-direction:column; justify-content:center; border:1px solid rgba(217,179,108,.25); border-radius:14px; background:rgba(255,255,255,.025); padding:12px; }
+    .box.full { grid-column:1/-1; }
+    .label { color:var(--gold); font-size:13px; margin-bottom:7px; }.value { font-weight:700; line-height:1.65; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:18px 0 12px; }
+    .btn { border:1px solid var(--gold); color:var(--cream); background:transparent; text-decoration:none; border-radius:999px; padding:11px 18px; cursor:pointer; font-family:'Tajawal',sans-serif; font-weight:700; }
+    .btn.primary { background:var(--gold); color:var(--dark); }
+    .notice { max-width:520px; margin:14px auto 8px; color:#f1dfbd; line-height:1.9; font-size:14px; border-top:1px solid rgba(217,179,108,.22); padding-top:12px; }
+    .music { max-width:520px; margin:12px auto 0; }.music iframe { width:100%; height:210px; border:0; border-radius:12px; }
+    .footer { color:var(--gold); margin-top:13px; font-family:'Amiri',serif; }
+    @media (max-width:480px) { .names .groom,.names .bride { display:block;font-size:43px;} .amp{display:block;margin:-3px 0}.info{grid-template-columns:1fr}.box.full{grid-column:auto}.music iframe{height:180px}.card{padding-inline:12px} }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="ornament">✦</div>
+      <div class="bismillah">بسم الله الرحمن الرحيم</div>
+      <p class="host">يتشرف السيد<br><strong>عامر محمد مزهر الخفاجي</strong></p>
+      <div class="names"><span class="groom">حسن</span><span class="amp">&amp;</span><span class="bride">مينا</span></div>
+      <p class="invitation">يسرنا دعوتكم لحضور حفل زفافنا مساء</p>
+
+      <div class="info">
+        <div class="box"><span class="label">التاريخ</span><span class="value">الجمعة — 11 / 12 / 2026</span></div>
+        <div class="box"><span class="label">الموعد</span><span class="value">من 4:00 عصرًا إلى 9:00 ليلًا</span></div>
+        <div class="box full"><span class="label">مكان الحفل</span><span class="value">قاعة حور — قرب ثانوية الفردوس للبنات</span></div>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="https://maps.google.com/?q=33.294598,44.290226" target="_blank" rel="noopener">عرض موقع القاعة</a>
+      </div>
+
+      <div class="notice">
+        <strong>موعد الانطلاق:</strong> من دار السيد عامر الساعة 3:00 عصرًا<br>
+        <strong>ملاحظة:</strong> منعًا للإحراج يمنع اصطحاب الأطفال والتصوير
+      </div>
+
+      <div class="music">
+        <iframe src="https://www.youtube-nocookie.com/embed/srqhzwoB3W4" title="خذها يا حسن - حسين الجسمي" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
+      <div class="footer">نورتونا، وحضوركم أجمل فرحة</div>
+    </section>
+  </main>
+</body>
+</html>
